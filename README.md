@@ -1,20 +1,46 @@
-# 🔐 Encryption Visualizer
+# 🔐 HashGuard – Hashing vs Encryption Visualizer
 
-An interactive web application that demonstrates how classical cryptographic algorithms work through step-by-step encryption and decryption. The project helps students understand encryption concepts by visualizing the transformation of plaintext into ciphertext.
+HashGuard is an interactive web application that helps users understand the difference between **hashing** and **encryption** through real-time visualization. The application demonstrates popular cryptographic hash functions and classical encryption algorithms, allowing users to experiment with text encryption, decryption, and secure hash generation in an intuitive interface.
 
 ---
 
 ## ✨ Features
 
-- 🔐 Caesar Cipher
-- 🔑 Vigenère Cipher
-- 🔤 Playfair Cipher
+- 🔐 Interactive Encryption & Decryption
+- 🔑 Caesar Cipher
+- 🔤 Vigenère Cipher
+- 🧩 Playfair Cipher
 - 📐 Hill Cipher
-- 🔄 Encryption & Decryption
-- ⚡ Real-time Output
-- 🎨 Interactive User Interface
-- 📱 Responsive Design
-- 📚 Educational Visualization
+- 🔒 MD5 Hash Generator
+- 🔒 SHA-1 Hash Generator
+- 🔒 SHA-224 Hash Generator
+- 🔒 SHA-256 Hash Generator
+- 🔒 SHA-384 Hash Generator
+- 🔒 SHA-512 Hash Generator
+- ⚡ Real-Time Hash Generation
+- 📊 Hashing vs Encryption Comparison
+- 📖 Educational Security Information
+- 🎨 Modern Responsive UI
+
+---
+
+## 🚀 Supported Algorithms
+
+### Encryption Algorithms
+
+- Caesar Cipher
+- Vigenère Cipher
+- Playfair Cipher
+- Hill Cipher
+
+### Hashing Algorithms
+
+- MD5
+- SHA-1
+- SHA-224
+- SHA-256
+- SHA-384
+- SHA-512
 
 ---
 
@@ -25,22 +51,27 @@ An interactive web application that demonstrates how classical cryptographic alg
 - React.js
 - Vite
 - JavaScript
-- CSS3
 - HTML5
+- CSS3
+
+### Cryptography
+
+- Classical Encryption Algorithms
+- Cryptographic Hash Functions
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-Encryption-Visualizer
+hashing-encryption-visualizer
 │
 ├── src
 │   ├── components
-│   ├── pages
 │   ├── algorithms
 │   ├── assets
-│   └── App.jsx
+│   ├── App.jsx
+│   └── main.jsx
 │
 ├── public
 ├── package.json
@@ -50,50 +81,7 @@ Encryption-Visualizer
 
 ---
 
-## 🚀 Supported Algorithms
 
-| Algorithm | Description |
-|-----------|-------------|
-| Caesar Cipher | Shift-based substitution cipher |
-| Vigenère Cipher | Keyword-based polyalphabetic cipher |
-| Playfair Cipher | Digraph substitution technique |
-| Hill Cipher | Matrix-based encryption algorithm |
-
----
-
-## 📸 Screenshots
-
-> Upload screenshots inside a folder named **screenshots** and update the image names below.
-
-### Home Page
-
-```md
-![Home](./screenshots/home.png)
-```
-
-### Caesar Cipher
-
-```md
-![Caesar](./screenshots/caesar.png)
-```
-
-### Vigenère Cipher
-
-```md
-![Vigenere](./screenshots/vigenere.png)
-```
-
-### Playfair Cipher
-
-```md
-![Playfair](./screenshots/playfair.png)
-```
-
-### Hill Cipher
-
-```md
-![Hill](./screenshots/hill.png)
-```
 
 ---
 
@@ -111,7 +99,7 @@ Install dependencies
 npm install
 ```
 
-Run the project
+Run the development server
 
 ```bash
 npm run dev
@@ -119,39 +107,48 @@ npm run dev
 
 ---
 
-## 🎯 Learning Outcomes
+## 🎯 What You'll Learn
 
-This project helped in understanding:
+This project demonstrates:
 
+- Difference between Hashing and Encryption
+- One-Way vs Two-Way Cryptography
+- Password Security Concepts
+- Secure Data Communication
 - Classical Cryptography
-- Encryption Techniques
-- React Component Architecture
-- State Management
-- JavaScript Logic
-- User Interface Design
+- Cryptographic Hash Functions
+- Data Integrity
+- Encryption Keys
+- React.js Development
+- JavaScript State Management
+
+---
+
+## 💡 Use Cases
+
+- 📚 Cybersecurity Education
+- 🎓 Computer Science Learning
+- 🔐 Password Security Demonstrations
+- 📡 Secure Communication Concepts
+- 🏫 Academic Mini Project
+- 👨‍💻 Cryptography Practice
 
 ---
 
 ## 🔮 Future Enhancements
 
-- AES Visualization
-- DES Visualization
-- RSA Algorithm
-- SHA Hashing
-- File Encryption
+- AES Encryption
+- DES Encryption
+- RSA Cryptography
+- Blowfish Algorithm
+- Triple DES
+- BCrypt Password Hashing
+- File Encryption & Decryption
+- Drag & Drop File Hashing
+- Download Encrypted Files
 - Dark / Light Theme
-- Animation of Encryption Steps
+- Animation of Encryption Process
 
----
 
-## 👩‍💻 Author
 
-**P. Niharika**
-
-Computer Science Engineering Student
-
-GitHub: https://github.com/nmit-1NT23CS154
-
----
-
-⭐ If you found this project useful, consider giving it a star!
+⭐ If you found this project useful, consider giving it a star.
