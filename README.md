@@ -1,16 +1,157 @@
-# React + Vite
+# 🔐 Encryption Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive web application that demonstrates how classical cryptographic algorithms work through step-by-step encryption and decryption. The project helps students understand encryption concepts by visualizing the transformation of plaintext into ciphertext.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔐 Caesar Cipher
+- 🔑 Vigenère Cipher
+- 🔤 Playfair Cipher
+- 📐 Hill Cipher
+- 🔄 Encryption & Decryption
+- ⚡ Real-time Output
+- 🎨 Interactive User Interface
+- 📱 Responsive Design
+- 📚 Educational Visualization
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+
+- React.js
+- Vite
+- JavaScript
+- CSS3
+- HTML5
+
+---
+
+## 📁 Project Structure
+
+```text
+Encryption-Visualizer
+│
+├── src
+│   ├── components
+│   ├── pages
+│   ├── algorithms
+│   ├── assets
+│   └── App.jsx
+│
+├── public
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## 🚀 Supported Algorithms
+
+| Algorithm | Description |
+|-----------|-------------|
+| Caesar Cipher | Shift-based substitution cipher |
+| Vigenère Cipher | Keyword-based polyalphabetic cipher |
+| Playfair Cipher | Digraph substitution technique |
+| Hill Cipher | Matrix-based encryption algorithm |
+
+---
+
+## 📸 Screenshots
+
+> Upload screenshots inside a folder named **screenshots** and update the image names below.
+
+### Home Page
+
+```md
+![Home](./screenshots/home.png)
+```
+
+### Caesar Cipher
+
+```md
+![Caesar](./screenshots/caesar.png)
+```
+
+### Vigenère Cipher
+
+```md
+![Vigenere](./screenshots/vigenere.png)
+```
+
+### Playfair Cipher
+
+```md
+![Playfair](./screenshots/playfair.png)
+```
+
+### Hill Cipher
+
+```md
+![Hill](./screenshots/hill.png)
+```
+
+---
+
+## ⚙ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/nmit-1NT23CS154/encryption-visualizer.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+This project helped in understanding:
+
+- Classical Cryptography
+- Encryption Techniques
+- React Component Architecture
+- State Management
+- JavaScript Logic
+- User Interface Design
+
+---
+
+## 🔮 Future Enhancements
+
+- AES Visualization
+- DES Visualization
+- RSA Algorithm
+- SHA Hashing
+- File Encryption
+- Dark / Light Theme
+- Animation of Encryption Steps
+
+---
+
+## 👩‍💻 Author
+
+**P. Niharika**
+
+Computer Science Engineering Student
+
+GitHub: https://github.com/nmit-1NT23CS154
+
+---
+
+⭐ If you found this project useful, consider giving it a star!
